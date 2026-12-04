@@ -77,7 +77,6 @@ export default function AdminLogin() {
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               className="w-full h-11 px-3.5 bg-surface border border-outline-variant focus:border-primary focus:outline-none transition-colors"
-              placeholder="admin@naarzi.com"
             />
           </div>
 
@@ -91,7 +90,6 @@ export default function AdminLogin() {
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               className="w-full h-11 px-3.5 bg-surface border border-outline-variant focus:border-primary focus:outline-none transition-colors"
-              placeholder="••••••••"
             />
           </div>
 
